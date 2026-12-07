@@ -1279,8 +1279,12 @@ mark.u-pruefen { padding: 1px 6px; border-radius: 4px; background: #ffe58a; colo
 .u-scan__text dt { font-size: 12px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: #3c5574; }
 .u-scan__text dd { margin: 0; font-size: 15px; font-weight: 900; color: var(--tief); font-variant-numeric: tabular-nums; }
 .u-scan__code { display: block; width: 190px; height: auto; border-radius: 10px; border: 1px solid #dce7f4; background: #fff; }
-.u-scan__kontakt { max-width: 60ch; font-size: 18px; line-height: 1.55; color: var(--tief); }
-.u-scan__kontakt a { font-weight: 800; color: var(--tief); text-decoration-color: var(--gelb); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.u-scan-kontakt__innen { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 420px); gap: 40px clamp(32px, 6vw, 96px); align-items: center; }
+.u-scan-kontakt .u-faq__seite { position: static; }
+.u-scan-kontakt .u-faq__seite > p a { font-weight: 800; color: var(--tief); text-decoration-color: var(--gelb); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.u-scan-kontakt .u-faq__mail { justify-self: start; }
+.u-scan-kontakt__bild { transform: rotate(2deg); }
+@media (max-width: 820px) { .u-scan-kontakt__innen { grid-template-columns: minmax(0, 1fr); } .u-scan-kontakt__bild { width: min(100%, 360px); margin: 6px 0 0 6px; } }
 @media (max-width: 520px) {
   .u-scan__artikel { grid-template-columns: 64px minmax(0, 1fr); padding: 14px; }
   .u-scan__pack { width: 64px; height: 78px; }
