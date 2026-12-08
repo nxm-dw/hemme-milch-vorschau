@@ -1162,3 +1162,14 @@
 .u-person, .u-person-platz, .u-weiter, .u-zitat, .mit-icon, .u-bv__icon, .u-bv__fakten, .u-sticker--dunkel, .u-heiss__werte, .beutel__fakten, .u-beutel__zahlen { --tn-ls: .01em; }
 .u-sticker:not(.u-sticker--dunkel), .werte__liste > li:not(.werte__karte--dunkel) { --tn-ls: -.03em; }
 .a h4, .station__jahr, .u-zeit__jahr, .zettel__titel { letter-spacing: var(--tn-ls); }
+
+/* Schmale Handys (unter 380 px): Beutel-Karten nicht breiter als der Bildschirm, lange Wörter dürfen umbrechen */
+@media (max-width: 600px) {
+  .beutel__buehne { grid-template-columns: minmax(0, 1fr); }
+  .beutel__fakten, .beutel__fakten li, .beutel__fakten li > * { min-width: 0; }
+}
+@media (max-width: 400px) {
+  .beutel__fakten li.mit-icon { grid-template-columns: 48px minmax(0, 1fr); column-gap: 12px; }
+  .beutel__fakten li.mit-icon img { width: 48px; height: 48px; }
+  .beutel__fakten li.mit-icon strong { font-size: min(22px, 5.6vw); }
+}

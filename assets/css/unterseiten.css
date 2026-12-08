@@ -1306,3 +1306,6 @@ mark.u-pruefen { padding: 1px 6px; border-radius: 4px; background: #ffe58a; colo
   .u-scan__code { width: 40mm; border: 0; }
   .u-scan__name, .u-scan__text dd { color: #000; }
 }
+
+/* Sehr schmale Handys: Bildunterschrift der Polaroids zweizeilig statt mit Auslassungspunkten */
+@media (max-width: 350px) { .u-pola figcaption { white-space: normal; overflow: visible; text-overflow: clip; line-height: 1.1; bottom: 9px; } }
